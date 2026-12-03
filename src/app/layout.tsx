@@ -8,13 +8,13 @@ const marathi = Noto_Serif_Devanagari({ subsets: ["devanagari"], variable: "--fo
 const cursive = Great_Vibes({ subsets: ["latin"], weight: "400", variable: "--font-cursive", display: "swap" });
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || process.env.RENDER_EXTERNAL_URL || "http://localhost:3000"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || process.env.RENDER_EXTERNAL_URL || "https://kartik-pooja-wedding.onrender.com"),
   title: "Pooja & Kartik | A Beautiful Beginning",
   description: "Join Pooja and Kartik as they celebrate their wedding.",
   openGraph: {
     title: "Pooja & Kartik | A Beautiful Beginning",
-    description: "A celebration of love, laughter and a beautiful new beginning.",
-    images: ["/images/couple/new-story-01.jpeg"],
+    description: "A little invitation to celebrate a beautiful new beginning. Tap to open.",
+    images: [{ url: "/images/wedding-share.jpg", width: 1200, height: 675, alt: "Pooja and Kartik invite you to their wedding" }],
   },
 };
 
