@@ -144,7 +144,7 @@ function Hero({ started, onNext }: { started: boolean; onNext: () => void }) {
   return (
     <section className="ride-hero">
       <Image
-        src={newPhotos[0]}
+        src="/images/couple/invitation-film-poster.jpg"
         alt={`${weddingConfig.couple.bride} and ${weddingConfig.couple.groom}`}
         fill
         priority

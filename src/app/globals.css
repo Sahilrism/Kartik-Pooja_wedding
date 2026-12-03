@@ -352,7 +352,6 @@ h2 em {
   z-index: -3;
   object-fit: cover;
   object-position: center;
-  animation: hero-reveal 12s ease-out both;
 }
 
 .hero-video {
@@ -368,8 +367,6 @@ h2 em {
 }
 
 .hero-video-ready { opacity: 1; }
-
-@keyframes hero-reveal { from { transform: scale(1.08); } to { transform: scale(1); } }
 
 .hero-border {
   position: absolute;
